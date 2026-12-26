@@ -1,0 +1,216 @@
+{
+ "ontwerpers": [
+  {
+   "naam": "C.P. (Kees) van Genk",
+   "rol": "architect",
+   "sterfjaar": 1914
+  },
+  {
+   "naam": "Gebroeders Oomen",
+   "rol": "architecten uitbreiding 1933"
+  }
+ ],
+ "bronnen": [
+  {
+   "id": "RM517119",
+   "soort": "register",
+   "titel": "Rijksmonumentenregister 517119, Sint-Catharinaplein 25, 4611 TV te Bergen op Zoom",
+   "maker": "Rijksdienst voor het Cultureel Erfgoed",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/517119",
+   "gebruik": [
+    "feiten"
+   ],
+   "opgehaald": "2026-12-26T07:56:15Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "AHN",
+   "titel": "Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)",
+   "maker": "Het Waterschapshuis / Rijkswaterstaat",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities",
+   "onderdelen": "hoogtes, erf en begroeiing",
+   "opgehaald": "2026-12-26T07:56:16Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "LUCHT",
+   "titel": "Luchtfoto's 2026, 2025, 2024",
+   "maker": "Beeldmateriaal Nederland",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+   "naamsvermelding": "Beeldmateriaal.nl, via PDOK (uitsnede)",
+   "url": "https://www.beeldmateriaal.nl/",
+   "onderdelen": "plattegrond en daken",
+   "opgehaald": "2026-12-26T07:56:16Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "3DBAG",
+   "titel": "3DBAG, gebouwen lod 2.2",
+   "maker": "3D geoinformation research group (TU Delft) en 3DGI",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/",
+   "naamsvermelding": "© 3DBAG by 3D geoinformation research group and 3DGI",
+   "url": "https://docs.3dbag.nl/en/copyright/",
+   "onderdelen": "buurpanden in de renders en het eerste blokmodel",
+   "opgehaald": "2026-12-26T07:56:16Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "BAG",
+   "titel": "Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)",
+   "maker": "Kadaster",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities",
+   "onderdelen": "omtrek",
+   "opgehaald": "2026-12-26T07:56:16Z"
+  },
+  {
+   "soort": "foto",
+   "titel": "Exterieur overzicht zuidgevel - Bergen op Zoom - 20324282 - RCE.jpg",
+   "maker": "J.P. de Koning",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "2001-03",
+   "url": "https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_zuidgevel_-_Bergen_op_Zoom_-_20324282_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1207768584",
+   "sha1_origineel": "4d1565295825eae2c8ecb32530ec3763808b957b",
+   "bestand": "Exterieur_overzicht_zuidgevel_-_Bergen_op_Zoom_-_20324282_-_RCE.jpg",
+   "sha256": "1a3924fc26608856bd32bdc0fcccfaa81891b4f58a63e763b6787c4a5759b524",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T07:40:27Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B01",
+   "onderdelen": "schip, transept, aanbouw, dakruiter, erf"
+  },
+  {
+   "soort": "foto",
+   "titel": "Exterieur overzicht westgevel - Bergen op Zoom - 20324283 - RCE.jpg",
+   "maker": "J.P. de Koning",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "2001-03",
+   "url": "https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_westgevel_-_Bergen_op_Zoom_-_20324283_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1237987185",
+   "sha1_origineel": "3848180c941e7911f61c1b4b86eb664b34a16141",
+   "bestand": "Exterieur_overzicht_westgevel_-_Bergen_op_Zoom_-_20324283_-_RCE.jpg",
+   "sha256": "fabb45702604df90a352e2c531b841f1025b188e38364f114f0d4400f70102ca",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T07:40:29Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B02",
+   "onderdelen": "voorgevel, portaal, nis, hagen"
+  },
+  {
+   "soort": "foto",
+   "titel": "Exterieur overzicht westgevel - Bergen op Zoom - 20324284 - RCE.jpg",
+   "maker": "J.P. de Koning",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "2001-03",
+   "url": "https://commons.wikimedia.org/wiki/File:Exterieur_overzicht_westgevel_-_Bergen_op_Zoom_-_20324284_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1237987192",
+   "sha1_origineel": "f5ce55a41ea26117c443c3a50d0cad3ec621b434",
+   "bestand": "Exterieur_overzicht_westgevel_-_Bergen_op_Zoom_-_20324284_-_RCE.jpg",
+   "sha256": "8bbb67e27790ef6eef6d4d16b180194a3e8f11c3a05a476b80bd3da9b7483748",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T07:40:35Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B03",
+   "onderdelen": "voorgevel, portaal, nis, hagen"
+  },
+  {
+   "soort": "foto",
+   "titel": "Foto kapel 31-07-2004 (noordwest, koor en transepten), via Reliwiki",
+   "maker": "Job van Nes, Zaandam",
+   "licentie": "Alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": "2004-07-31",
+   "url": "https://reliwiki.nl/index.php/Bergen_op_Zoom,_Sint_Catharinaplein_25_-_St._Catharinakapel#foto10",
+   "herkomst": null,
+   "bestand": "reliwiki_10.jpg",
+   "sha256": "1d6299b95ba524ebfd96a9617087f4e4cd4ced59f99fb3a6cadb0b5b14282052",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": null,
+   "toestemming": null,
+   "opgehaald": "2026-12-26T07:41:00Z",
+   "id": "B04"
+  },
+  {
+   "soort": "foto",
+   "titel": "Foto kapel 31-07-2004 (zuidoost, schip en voorgevel), via Reliwiki",
+   "maker": "Job van Nes, Zaandam",
+   "licentie": "Alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": "2004-07-31",
+   "url": "https://reliwiki.nl/index.php/Bergen_op_Zoom,_Sint_Catharinaplein_25_-_St._Catharinakapel#foto11",
+   "herkomst": null,
+   "bestand": "reliwiki_11.jpg",
+   "sha256": "675c8c0a1349ea34e3565029365b2bc827b26f5fd40be812f4e1c7838871cc08",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": null,
+   "toestemming": null,
+   "opgehaald": "2026-12-26T07:41:00Z",
+   "id": "B05"
+  },
+  {
+   "soort": "foto",
+   "titel": "Foto kapel 31-07-2004 (zuidwest, transept en dakruiter), via Reliwiki",
+   "maker": "Job van Nes, Zaandam",
+   "licentie": "Alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": "2004-07-31",
+   "url": "https://reliwiki.nl/index.php/Bergen_op_Zoom,_Sint_Catharinaplein_25_-_St._Catharinakapel#foto12",
+   "herkomst": null,
+   "bestand": "reliwiki_12.jpg",
+   "sha256": "2c81822e7c1e4760927796e8a04a37a3e47d01b7b88663541ffec6596dfee14c",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": null,
+   "toestemming": null,
+   "opgehaald": "2026-12-26T07:41:00Z",
+   "id": "B06"
+  }
+ ]
+}
